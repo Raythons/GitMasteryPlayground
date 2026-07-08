@@ -5,3 +5,4 @@ namespace GitMasteryPlayground.Services
         // AuthService logic
     }
 }
+// Conflicting auth services
