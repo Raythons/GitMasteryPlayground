@@ -12,3 +12,4 @@ namespace GitMasteryPlayground.API
         }
     }
 }
+// Auth changes
