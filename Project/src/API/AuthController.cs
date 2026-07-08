@@ -12,3 +12,4 @@ namespace GitMasteryPlayground.API
         }
     }
 }
+// Bugfix for login
