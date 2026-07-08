@@ -5,3 +5,4 @@ namespace GitMasteryPlayground.Services
         // UserService logic
     }
 }
+// User service changes
